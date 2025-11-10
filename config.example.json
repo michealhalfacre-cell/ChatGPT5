@@ -1,0 +1,5 @@
+{
+    "api_key": "your-openai-api-key-here",
+    "model": "gpt-5",
+    "max_tokens": 2000
+}

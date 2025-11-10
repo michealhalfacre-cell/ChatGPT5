@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -205,3 +206,14 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+=======
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
+data/*.csv
+data/*.json
+logs/
+>>>>>>> 7531f9b (Initial project setup)
